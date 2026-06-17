@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal Chatroom</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="terminal">
+        <div id="status-bar">
+            <span class="status-node">NODE: 01</span>
+            <span id="connection-status" class="disconnected">STATUS: OFFLINE</span>
+        </div>
+
+        <div id="output">
+            <div class="log-entry system">[SYSTEM] To join type: user &lt;your_username&gt;.</div>
+            <div class="log-entry system">[SYSTEM] Waiting to initialize connection...</div>
+        </div>
+
+        <div class="input-line">
+            <span class="prompt">guest@chat:~$</span>
+            <input type="text" id="terminal-input" autofocus autocomplete="off">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
